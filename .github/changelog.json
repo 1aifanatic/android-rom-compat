@@ -1,6 +1,7 @@
 {
-  "commit": "5994539540b65fcd66aa30d2b3673053a01ee74b",
+  "commit": "87746147c1571b0b245e20cc70a3614225d26b3b",
   "entries": [
+    {"date":"2026-12-01","commit":"8774614","pr":206,"type":"support","id":"xiaomi/davinci","rom":"lineageos","kind":"updated","fields":["features.volte","features.vowifi","features.wallet","features.push","features.integrity","features.camera","features.fingerprint","features.nfc","features.bluetooth_audio","features.widevine"]},
     {"date":"2026-11-30","commit":"f862caf","pr":200,"type":"device","id":"xiaomi/gale","name":"Redmi 13C","kind":"updated","fields":["aliases"]},
     {"date":"2026-11-30","commit":"f862caf","pr":200,"type":"device","id":"xiaomi/plato","name":"Xiaomi 12T","kind":"added"},
     {"date":"2026-11-30","commit":"f862caf","pr":200,"type":"support","id":"amazon/raspite","rom":"lineageos","kind":"added"},
