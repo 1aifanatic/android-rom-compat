@@ -1,6 +1,7 @@
 {
-  "commit": "9743e26a2dc598f58dfcc5004d7d551383cf99ec",
+  "commit": "741f293a4dfe28a7c8bc2e2c67531f273b1f465f",
   "entries": [
+    {"date":"2026-12-01","commit":"741f293","pr":210,"type":"device","id":"lg/g3ds","name":"G3 (dualsim)","kind":"updated","fields":["aliases","released","soc","hardware"]},
     {"date":"2026-12-01","commit":"9743e26","pr":209,"type":"device","id":"oneplus/ebba","name":"Nord CE 5G","kind":"updated","fields":["aliases"]},
     {"date":"2026-12-01","commit":"9743e26","pr":209,"type":"device","id":"xiaomi/ysl","name":"Redmi Y2/S2","kind":"updated","fields":["aliases"]},
     {"date":"2026-12-01","commit":"9f407fb","pr":208,"type":"support","id":"gigaset/gs290","rom":"eos","kind":"updated","fields":["features.volte"]},
