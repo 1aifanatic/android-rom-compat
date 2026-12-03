@@ -1,6 +1,10 @@
 {
-  "commit": "741f293a4dfe28a7c8bc2e2c67531f273b1f465f",
+  "commit": "c436b44e12395e0d6cea595a54e11fd5f395bc38",
   "entries": [
+    {"date":"2026-12-03","commit":"c436b44","pr":213,"type":"device","id":"shift/axolotl","name":"SHIFT6mq","kind":"updated","fields":["relock"]},
+    {"date":"2026-12-03","commit":"c436b44","pr":213,"type":"device","id":"shift/otter","name":"SHIFTphone 8.0","kind":"updated","fields":["relock"]},
+    {"date":"2026-12-03","commit":"071873c","pr":212,"type":"support","id":"realme/oscar","rom":"lineageos","kind":"updated","fields":["features.camera"]},
+    {"date":"2026-12-03","commit":"071873c","pr":212,"type":"support","id":"realme/oscarru","rom":"lineageos","kind":"updated","fields":["features.camera"]},
     {"date":"2026-12-01","commit":"741f293","pr":210,"type":"device","id":"lg/g3ds","name":"G3 (dualsim)","kind":"updated","fields":["aliases","released","soc","hardware"]},
     {"date":"2026-12-01","commit":"9743e26","pr":209,"type":"device","id":"oneplus/ebba","name":"Nord CE 5G","kind":"updated","fields":["aliases"]},
     {"date":"2026-12-01","commit":"9743e26","pr":209,"type":"device","id":"xiaomi/ysl","name":"Redmi Y2/S2","kind":"updated","fields":["aliases"]},
