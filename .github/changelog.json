@@ -1,6 +1,7 @@
 {
-  "commit": "c436b44e12395e0d6cea595a54e11fd5f395bc38",
+  "commit": "d241c06ce268455a808b1843d56ef8c183af18fa",
   "entries": [
+    {"date":"2026-12-03","commit":"d241c06","pr":214,"type":"rom","id":"calyxos","name":"CalyxOS","kind":"updated","fields":["features.integrity"]},
     {"date":"2026-12-03","commit":"c436b44","pr":213,"type":"device","id":"shift/axolotl","name":"SHIFT6mq","kind":"updated","fields":["relock"]},
     {"date":"2026-12-03","commit":"c436b44","pr":213,"type":"device","id":"shift/otter","name":"SHIFTphone 8.0","kind":"updated","fields":["relock"]},
     {"date":"2026-12-03","commit":"071873c","pr":212,"type":"support","id":"realme/oscar","rom":"lineageos","kind":"updated","fields":["features.camera"]},
