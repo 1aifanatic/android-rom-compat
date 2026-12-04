@@ -1,6 +1,15 @@
 {
-  "commit": "d241c06ce268455a808b1843d56ef8c183af18fa",
+  "commit": "f596019dc536fda25ccce3a3f7ad5056b74a2699",
   "entries": [
+    {"date":"2026-12-04","commit":"f596019","pr":215,"type":"support","id":"motorola/eqs","rom":"lineageos","kind":"updated","fields":["features.volte"]},
+    {"date":"2026-12-04","commit":"f596019","pr":215,"type":"support","id":"oneplus/gunnar","rom":"lineageos","kind":"updated","fields":["features.volte"]},
+    {"date":"2026-12-04","commit":"f596019","pr":215,"type":"support","id":"oneplus/lexus","rom":"lineageos","kind":"updated","fields":["features.volte"]},
+    {"date":"2026-12-04","commit":"f596019","pr":215,"type":"support","id":"oneplus/waffle","rom":"lineageos","kind":"updated","fields":["features.volte"]},
+    {"date":"2026-12-04","commit":"f596019","pr":215,"type":"support","id":"realme/bale","rom":"lineageos","kind":"updated","fields":["features.volte"]},
+    {"date":"2026-12-04","commit":"f596019","pr":215,"type":"support","id":"xiaomi/garnet","rom":"lineageos","kind":"updated","fields":["features.volte"]},
+    {"date":"2026-12-04","commit":"f596019","pr":215,"type":"support","id":"xiaomi/peridot","rom":"lineageos","kind":"updated","fields":["features.volte"]},
+    {"date":"2026-12-04","commit":"f596019","pr":215,"type":"support","id":"xiaomi/thyme","rom":"lineageos","kind":"updated","fields":["features.volte"]},
+    {"date":"2026-12-04","commit":"f596019","pr":215,"type":"support","id":"xiaomi/umi","rom":"lineageos","kind":"updated","fields":["features.volte"]},
     {"date":"2026-12-03","commit":"d241c06","pr":214,"type":"rom","id":"calyxos","name":"CalyxOS","kind":"updated","fields":["features.integrity"]},
     {"date":"2026-12-03","commit":"c436b44","pr":213,"type":"device","id":"shift/axolotl","name":"SHIFT6mq","kind":"updated","fields":["relock"]},
     {"date":"2026-12-03","commit":"c436b44","pr":213,"type":"device","id":"shift/otter","name":"SHIFTphone 8.0","kind":"updated","fields":["relock"]},
