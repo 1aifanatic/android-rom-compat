@@ -1,6 +1,7 @@
 {
-  "commit": "f596019dc536fda25ccce3a3f7ad5056b74a2699",
+  "commit": "2c94db2ecddbc68787a64634c3af17389488ed69",
   "entries": [
+    {"date":"2026-12-04","commit":"2c94db2","pr":216,"type":"support","id":"xiaomi/vayu","rom":"lineageos","kind":"updated","fields":["features.volte"]},
     {"date":"2026-12-04","commit":"f596019","pr":215,"type":"support","id":"motorola/eqs","rom":"lineageos","kind":"updated","fields":["features.volte"]},
     {"date":"2026-12-04","commit":"f596019","pr":215,"type":"support","id":"oneplus/gunnar","rom":"lineageos","kind":"updated","fields":["features.volte"]},
     {"date":"2026-12-04","commit":"f596019","pr":215,"type":"support","id":"oneplus/lexus","rom":"lineageos","kind":"updated","fields":["features.volte"]},
