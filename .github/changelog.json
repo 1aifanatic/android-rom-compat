@@ -1,6 +1,8 @@
 {
-  "commit": "672049f99e211fc8392b900394cb0c43936fb889",
+  "commit": "f29bf8755deba99806a30b16e332b75a45d2ac05",
   "entries": [
+    {"date":"2026-12-04","commit":"f29bf87","pr":218,"type":"device","id":"nubia/cerro","name":"Z60 Ultra","kind":"updated","fields":["released"]},
+    {"date":"2026-12-04","commit":"f29bf87","pr":218,"type":"support","id":"xiaomi/myron","rom":"evolutionx","kind":"updated","fields":["features.bluetooth_audio"]},
     {"date":"2026-12-04","commit":"672049f","pr":217,"type":"device","id":"nubia/cerro","name":"Z60 Ultra","kind":"added"},
     {"date":"2026-12-04","commit":"672049f","pr":217,"type":"device","id":"xiaomi/myron","name":"Redmi K90 Pro Max","kind":"added"},
     {"date":"2026-12-04","commit":"672049f","pr":217,"type":"support","id":"google/blazer","rom":"evolutionx","kind":"added"},
