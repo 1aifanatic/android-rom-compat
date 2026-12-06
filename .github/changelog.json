@@ -1,6 +1,8 @@
 {
-  "commit": "f29bf8755deba99806a30b16e332b75a45d2ac05",
+  "commit": "6c72efa74cb182488799ccbe387936ccdcbe862d",
   "entries": [
+    {"date":"2026-12-06","commit":"6c72efa","pr":228,"type":"device","id":"xiaomi/air","name":"Redmi 13C 5G","kind":"added"},
+    {"date":"2026-12-06","commit":"6c72efa","pr":228,"type":"device","id":"xiaomi/zorn","name":"POCO F7 Pro","kind":"added"},
     {"date":"2026-12-04","commit":"f29bf87","pr":218,"type":"device","id":"nubia/cerro","name":"Z60 Ultra","kind":"updated","fields":["released"]},
     {"date":"2026-12-04","commit":"f29bf87","pr":218,"type":"support","id":"xiaomi/myron","rom":"evolutionx","kind":"updated","fields":["features.bluetooth_audio"]},
     {"date":"2026-12-04","commit":"672049f","pr":217,"type":"device","id":"nubia/cerro","name":"Z60 Ultra","kind":"added"},
