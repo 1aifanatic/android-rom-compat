@@ -1,6 +1,13 @@
 {
-  "commit": "785568c4002bd229e4e9ea5201b4f82235a4f1a0",
+  "commit": "34db6cfb00d0a1e66fcf46b92a64689d84ec6212",
   "entries": [
+    {"date":"2026-12-06","commit":"34db6cf","pr":229,"type":"support","id":"motorola/roadstr","rom":"lineageos","kind":"updated","fields":["features.volte"]},
+    {"date":"2026-12-06","commit":"34db6cf","pr":229,"type":"support","id":"oneplus/avalon","rom":"lineageos","kind":"updated","fields":["features.volte"]},
+    {"date":"2026-12-06","commit":"34db6cf","pr":229,"type":"support","id":"oneplus/dre","rom":"lineageos","kind":"updated","fields":["features.bluetooth_audio"]},
+    {"date":"2026-12-06","commit":"34db6cf","pr":229,"type":"support","id":"samsung/crownlte","rom":"eos","kind":"updated","fields":["features.bluetooth_audio"]},
+    {"date":"2026-12-06","commit":"34db6cf","pr":229,"type":"support","id":"samsung/dm1q","rom":"evolutionx","kind":"updated","fields":["features.volte","features.vowifi"]},
+    {"date":"2026-12-06","commit":"34db6cf","pr":229,"type":"support","id":"samsung/dm2q","rom":"evolutionx","kind":"updated","fields":["features.volte","features.vowifi"]},
+    {"date":"2026-12-06","commit":"34db6cf","pr":229,"type":"support","id":"samsung/dm3q","rom":"evolutionx","kind":"updated","fields":["features.volte","features.vowifi"]},
     {"date":"2026-12-06","commit":"785568c","pr":223,"type":"device","id":"motorola/roadstr","name":"edge 70","kind":"added"},
     {"date":"2026-12-06","commit":"785568c","pr":223,"type":"device","id":"xiaomi/elish","name":"Xiaomi Pad 5 Pro","kind":"added"},
     {"date":"2026-12-06","commit":"785568c","pr":223,"type":"device","id":"xiaomi/enuma","name":"Xiaomi Pad 5 Pro 5G","kind":"added"},
