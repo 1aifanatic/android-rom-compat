@@ -1,6 +1,12 @@
 {
-  "commit": "34db6cfb00d0a1e66fcf46b92a64689d84ec6212",
+  "commit": "689e2793f4783bc587d5ac490e682e2d2fcbd97d",
   "entries": [
+    {"date":"2026-12-07","commit":"689e279","pr":231,"type":"support","id":"google/rango","rom":"risingos","kind":"updated","fields":["android"]},
+    {"date":"2026-12-07","commit":"689e279","pr":231,"type":"support","id":"motorola/pstar","rom":"derpfest","kind":"updated","fields":["status"],"status":"discontinued"},
+    {"date":"2026-12-07","commit":"689e279","pr":231,"type":"support","id":"oneplus/ebba","rom":"lineageos-microg","kind":"added"},
+    {"date":"2026-12-07","commit":"689e279","pr":231,"type":"support","id":"samsung/a55x","rom":"lineageos-microg","kind":"added"},
+    {"date":"2026-12-07","commit":"689e279","pr":231,"type":"support","id":"samsung/dm3q","rom":"lineageos-microg","kind":"added"},
+    {"date":"2026-12-07","commit":"689e279","pr":231,"type":"support","id":"xiaomi/surya","rom":"alphadroid","kind":"updated","fields":["status"],"status":"discontinued"},
     {"date":"2026-12-06","commit":"34db6cf","pr":229,"type":"support","id":"motorola/roadstr","rom":"lineageos","kind":"updated","fields":["features.volte"]},
     {"date":"2026-12-06","commit":"34db6cf","pr":229,"type":"support","id":"oneplus/avalon","rom":"lineageos","kind":"updated","fields":["features.volte"]},
     {"date":"2026-12-06","commit":"34db6cf","pr":229,"type":"support","id":"oneplus/dre","rom":"lineageos","kind":"updated","fields":["features.bluetooth_audio"]},
