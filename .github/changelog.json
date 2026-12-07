@@ -1,6 +1,7 @@
 {
-  "commit": "689e2793f4783bc587d5ac490e682e2d2fcbd97d",
+  "commit": "8d0e156e3e1422fd474883b3e31553a27275da38",
   "entries": [
+    {"date":"2026-12-07","commit":"8d0e156","pr":233,"type":"support","id":"google/rango","rom":"risingos","kind":"updated","fields":["android"]},
     {"date":"2026-12-07","commit":"689e279","pr":231,"type":"support","id":"google/rango","rom":"risingos","kind":"updated","fields":["android"]},
     {"date":"2026-12-07","commit":"689e279","pr":231,"type":"support","id":"motorola/pstar","rom":"derpfest","kind":"updated","fields":["status"],"status":"discontinued"},
     {"date":"2026-12-07","commit":"689e279","pr":231,"type":"support","id":"oneplus/ebba","rom":"lineageos-microg","kind":"added"},
